@@ -4,7 +4,7 @@ ForgeAI is a production-grade, Clean Architecture software development engine th
 
 ---
 
-## 🚀 Key Architectural Pillars
+## Key Architectural Pillars
 
 1. **Dynamic Agent Registry**: Dynamically discovers and instantiates agents with dependency-aware decorators (`@register_agent`), eliminating circular dependencies.
 2. **Decoupled Event Bus**: Implements a publisher-subscriber coordination system broadcasting state transitions (`TaskCreated`, `ArchitectureApproved`, `ReviewCompleted`, `QACompleted`, `ReleasePrepared`).
